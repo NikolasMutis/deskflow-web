@@ -219,6 +219,15 @@ export function AuthScreen({
             </button>
           </form>
 
+          {mode === 'api' && tab === 'login' ? (
+            <div className="demo-shortcuts">
+              <p>
+                Cuentas de prueba en PostgreSQL: <strong>admin@deskflow.dev</strong> /{' '}
+                <code>Admin123!</code> (o crea una cuenta nueva).
+              </p>
+            </div>
+          ) : null}
+
           {mode === 'demo' ? (
             <div className="demo-shortcuts">
               <p>Acceso rápido por rol (Modo Demo):</p>

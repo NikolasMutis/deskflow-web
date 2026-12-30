@@ -4,7 +4,8 @@
 
 **DeskFlow Web** es la interfaz **Frontend** construida con **React 19 + TypeScript + Vite** para la plataforma de mesa de ayuda **[DeskFlow API](https://github.com/NikolasMutis/deskflow-api)** (Node.js, Express, PostgreSQL, JWT, RBAC y Docker).
 
-**Demo interactiva en vivo:** https://deskflow-web-silk.vercel.app *(inicia en Modo Demo con acceso en 1 clic por rol: Admin, Agente y Usuario).*
+- **App en vivo (Vercel):** https://deskflow-web-silk.vercel.app *(incluye **Modo Demo** inmediato y pestaña **API Real** conectada a PostgreSQL en la nube).*
+- **Backend en vivo (Render + PostgreSQL):** https://deskflow-api-z1x8.onrender.com/docs
 
 ---
 
